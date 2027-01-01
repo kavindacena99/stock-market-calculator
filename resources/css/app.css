@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+:root{font:15px/1.55 "Segoe UI",sans-serif;color:#162942;background:#f3f6fa;font-variant-numeric:tabular-nums}
+header{background:white;border-bottom:1px solid #dde5ef}
+header nav,main{width:min(1320px,94%);margin:auto}
+header nav,.heading,.fields,.line,.brand{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header nav{min-height:74px;gap:clamp(12px,2vw,34px);padding:12px 0}
+header a{color:#52637a}
+.brand{font-size:25px;font-weight:800;letter-spacing:-1px;gap:10px;color:#132e46;margin-right:3%}
+.brand i{width:29px;height:29px;background:linear-gradient(90deg,#06ac92 25%,transparent 25% 36%,#0d897c 36% 61%,transparent 61% 72%,#103b58 72%);clip-path:polygon(0 55%,36% 55%,36% 30%,72% 30%,72% 0,100% 0,100% 100%,0 100%)}
+header form{margin-left:auto}
+a,.link,.active,summary{color:#007466;font-weight:600;cursor:pointer}
+a:hover,.link:hover{text-decoration:underline}
+.active{box-shadow:0 3px #00aa91}
+main{padding:36px 0}
+.heading{gap:14px;margin-bottom:22px}
+.heading>div:first-child,.heading h3{margin-right:auto}
+h1,h2,h3,strong{font-weight:650}
+h1{font-size:32px;letter-spacing:-1px}
+h2{font-size:clamp(22px,2vw,33px);margin:12px 0;overflow-wrap:anywhere}
+h3{font-size:20px;letter-spacing:-.5px}
+p,small{color:#576980}
+p{margin:12px 0}
+button,.button,.secondary{border-radius:9px;font-weight:600;cursor:pointer;padding:11px 18px;color:white;background:#007968}
+button:hover,.button:hover{background:#065e53}
+.secondary{background:white;color:#145e57;border:1px solid #cedbd9}
+.link,.link:hover{background:none;color:#006e61;padding:6px}
+.danger{background:#af3244;margin-top:20px}
+section,article,.card,details{background:white;border:1px solid #dee6ee;border-radius:16px;padding:23px;min-width:0;margin-bottom:20px;overflow:auto}
+.metrics,.split{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.split{grid-template-columns:1.45fr 1fr}
+.hero{background:#10384b;color:white}
+.hero small,.hero a{color:#a5efe0}
+.gain{color:#008168}.loss{color:#ba3747}
+.line,.bar{display:flex;justify-content:space-between;gap:14px;padding:17px 0;border-top:1px solid #edf1f6}
+.line strong{text-align:right;overflow-wrap:anywhere}
+.bar{align-items:center;flex-wrap:wrap}
+.bar>div:nth-child(2){flex:1;min-width:80px}
+.bar>div:last-child{text-align:right}
+.track{background:#eff4fa;margin:6px 0;border-radius:8px}
+.track i,.key{display:inline-block;height:10px;border-radius:6px;background:#8ea6cf;vertical-align:middle}
+.track i{display:block}.key{width:10px}.track i.teal,.key.teal{background:#07a68b}
+table{width:100%;text-align:right;white-space:nowrap;font-size:14px}
+th,td{padding:14px 12px;border-bottom:1px solid #edf1f6}
+.compact td{padding:6px 10px}
+th{background:#f2f6fa;color:#465973;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+td a{color:inherit;font-weight:500}
+tr:hover{background:#f5faf9}
+.fields{align-items:end;margin:20px 0;gap:15px}
+label{display:block;font-weight:600;font-size:14px;flex:1;min-width:145px}
+input,select{width:100%;border:1px solid #cbd5df;background:white;padding:10px;border-radius:8px;display:block;margin-top:6px;font-weight:400}
+.card{max-width:790px;margin:auto}
+.card>label,.card>button{margin-bottom:18px}
+[hidden]{display:none}
+@media(max-width:960px){.metrics{grid-template-columns:1fr 1fr}.split{display:block}header form{margin-left:0}}
+@media(max-width:560px){.metrics{grid-template-columns:1fr;gap:10px}article{margin:0;padding:15px}.split{margin-top:14px}.brand{width:100%}section{padding:14px}h2{margin:4px 0}}
